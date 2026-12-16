@@ -1,0 +1,30 @@
+AGENTS.md
+  h_3f4a8b8e6e41e4 33,57-60,202-208
+Makefile
+  h_3f4a8b8e6e41e4 59-63,143-149
+README.md
+  h_3f4a8b8e6e41e4 78-79
+deploy/README.md
+  h_3f4a8b8e6e41e4 207-208
+deploy/kind/README.md
+  h_3f4a8b8e6e41e4 1-69
+deploy/kind/cluster.yaml
+  h_3f4a8b8e6e41e4 1-14
+deploy/kind/manage.py
+  h_3f4a8b8e6e41e4 1-241
+deploy/kind/smoke.py
+  h_3f4a8b8e6e41e4 1-50
+deploy/kind/test_manage.py
+  h_3f4a8b8e6e41e4 1-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b1e5ae85224ace2d2ae583d9a2051c56fde85f8a",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
