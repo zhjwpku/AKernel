@@ -1,0 +1,38 @@
+AGENTS.md
+  h_3f4a8b8e6e41e4 32,96,113,142,262-264
+Makefile
+  h_3f4a8b8e6e41e4 57
+README.md
+  h_3f4a8b8e6e41e4 76-77
+deploy/README.md
+  h_3f4a8b8e6e41e4 7,203
+deploy/standalone/README.md
+  h_3f4a8b8e6e41e4 3,8,12,21,23,67,119-139,189
+deploy/standalone/manage.py
+  h_3f4a8b8e6e41e4 10,25-26,44-47,67-69,77-104,106,110-118,120,124-128,178-180,203,210-259,266,272-276,280-290,294-297,299-300,302-304,312,315-323,330-331,333-336,341,347-348,355-363,368,387-391,395,405-411,414,420-428
+deploy/standalone/orbstack-preflight.sh
+  h_3f4a8b8e6e41e4 4,19,67,121
+deploy/standalone/start.sh
+  h_3f4a8b8e6e41e4 28-29,31-33,59-92,94,97,193,197,207,212-215,218,274,383,388-394,396-410,415,428,438-448,450,456,465,546,550,588,594,603,648,651,666-675,677,681,683,688,692,707,711,717-719,721,749-761,763-764,767-770
+deploy/standalone/stop.sh
+  h_3f4a8b8e6e41e4 6,12-13,34-59,61,67,110,114
+deploy/standalone/test-source.sh
+  h_3f4a8b8e6e41e4 9-26,46-52,54-55
+deploy/standalone/test_podman.py
+  h_3f4a8b8e6e41e4 1-199
+deploy/standalone/test_start_platform.py
+  h_3f4a8b8e6e41e4 29,79-88,94-95,101-103,118-125,144-145,147-149,159-160,187-197,201-264,349
+deploy/standalone/test_stop.py
+  h_3f4a8b8e6e41e4 26-27,42-45,168-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "66a080c8cacc35bcad60ba9ff4f7940d0dc471da",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
