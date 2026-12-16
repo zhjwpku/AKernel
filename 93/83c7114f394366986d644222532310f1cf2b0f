@@ -1,0 +1,22 @@
+deploy/akernel/charts/core/templates/etcd/etcd.yaml
+  h_3f4a8b8e6e41e4 62-76
+deploy/akernel/charts/core/templates/traefik/service.yaml
+  h_3f4a8b8e6e41e4 24-26,30-32,38
+deploy/akernel/charts/core/values.yaml
+  h_3f4a8b8e6e41e4 563-566
+deploy/kind/test_chart.py
+  h_3f4a8b8e6e41e4 1-91
+deploy/kind/values.yaml
+  h_3f4a8b8e6e41e4 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9383c7114f394366986d644222532310f1cf2b0f",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
