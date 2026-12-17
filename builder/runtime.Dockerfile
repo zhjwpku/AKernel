@@ -92,11 +92,12 @@ RUN apt-get update && \
     apt-get install -y --no-install-recommends erofs-utils && \
     rm -rf /var/lib/apt/lists/*
 
+COPY builder/scripts/build-runtime-erofs.sh /usr/local/libexec/build-runtime-erofs.sh
+
 FROM erofs-builder-base AS rrt-erofs-builder
 
 COPY --from=rrt-runtime-rootfs / /rootfs
-RUN mkfs.erofs -E noinline_data /yr-runtime-rootfs.img /rootfs && \
-    fsck.erofs /yr-runtime-rootfs.img
+RUN sh /usr/local/libexec/build-runtime-erofs.sh /yr-runtime-rootfs.img /rootfs
 
 FROM scratch AS runtime-rrt
 COPY --from=rrt-erofs-builder /yr-runtime-rootfs.img /yr-runtime-rootfs.img
@@ -211,8 +212,7 @@ RUN set -eux; \
 FROM erofs-builder-base AS python-erofs-builder
 
 COPY --from=python-runtime-rootfs / /rootfs
-RUN mkfs.erofs -E noinline_data /yr-runtime-rootfs.img /rootfs && \
-    fsck.erofs /yr-runtime-rootfs.img
+RUN sh /usr/local/libexec/build-runtime-erofs.sh /yr-runtime-rootfs.img /rootfs
 
 FROM scratch AS runtime-python
 COPY --from=python-erofs-builder /yr-runtime-rootfs.img /yr-runtime-rootfs.img
