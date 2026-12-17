@@ -1,0 +1,48 @@
+deploy/kind/manage.py
+  h_3f4a8b8e6e41e4 1-241
+  h_3f4a8b8e6e41e4 242-258
+deploy/kind/test_manage.py
+  h_3f4a8b8e6e41e4 1-173
+  h_3f4a8b8e6e41e4 174-250
+deploy/README.md
+  h_3f4a8b8e6e41e4 207-208
+deploy/akernel/charts/core/values.yaml
+  h_3f4a8b8e6e41e4 563-566
+deploy/kind/test_chart.py
+  h_3f4a8b8e6e41e4 1-88,114-116
+  h_3f4a8b8e6e41e4 89-113
+AGENTS.md
+  h_3f4a8b8e6e41e4 33,57-60,202-208
+deploy/kind/README.md
+  h_3f4a8b8e6e41e4 1-69
+  h_3f4a8b8e6e41e4 70-77
+README.md
+  h_3f4a8b8e6e41e4 78-79
+deploy/akernel/charts/core/templates/etcd/etcd.yaml
+  h_3f4a8b8e6e41e4 62-76
+deploy/kind/smoke.py
+  h_3f4a8b8e6e41e4 1-50
+  h_3f4a8b8e6e41e4 51-75
+Makefile
+  h_3f4a8b8e6e41e4 59-63,143-149
+deploy/kind/cluster.yaml
+  h_3f4a8b8e6e41e4 1-14
+deploy/akernel/charts/core/templates/traefik/service.yaml
+  h_3f4a8b8e6e41e4 27-29,33-35,41
+  h_3f4a8b8e6e41e4 2-4
+deploy/kind/values.yaml
+  h_3f4a8b8e6e41e4 1-56
+deploy/kind/test_smoke.py
+  h_3f4a8b8e6e41e4 1-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2d386183b845df778efe3c7719130a268b762261",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
