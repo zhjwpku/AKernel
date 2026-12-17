@@ -1,0 +1,26 @@
+builder/node.Dockerfile
+  h_3f4a8b8e6e41e4 45-48,54,56,78,81,114,117,154,179,182,206,209,231,234,310,313,347,350,378,381,410
+deploy/scripts/build-image.sh
+  h_3f4a8b8e6e41e4 17,72,77-81,131,236-241,268-275,389,424,475
+builder/runtime.Dockerfile
+  h_3f4a8b8e6e41e4 10-13,21,23,41,53,56,80,83
+AGENTS.md
+  h_3f4a8b8e6e41e4 133-135,155,190,192
+builder/scripts/test-build-image.py
+  h_3f4a8b8e6e41e4 181-182,188,400-434,764
+builder/README.md
+  h_3f4a8b8e6e41e4 5-19
+Makefile
+  h_3f4a8b8e6e41e4 64,131,152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "15bf178d801d77e828fba20f8118a06978673b68",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
