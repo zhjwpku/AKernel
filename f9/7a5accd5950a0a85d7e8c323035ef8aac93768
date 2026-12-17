@@ -1,0 +1,66 @@
+deploy/akernel/charts/core/templates/adx/public-service.yaml
+  h_3f4a8b8e6e41e4 2,34-36,40-42
+deploy/kind/test_adx_build_env.py
+  h_3f4a8b8e6e41e4 1-88
+deploy/kind/test_manage.py
+  h_3f4a8b8e6e41e4 1-56,61-379,381-406,423-424,426-557
+  h_3f4a8b8e6e41e4 57-60,380,407-422,425
+README.md
+  h_3f4a8b8e6e41e4 80-86
+builder/scripts/test-build-image.py
+  h_3f4a8b8e6e41e4 181-182,188,400-403,405-417,424-431,433-440,770
+  h_3f4a8b8e6e41e4 404,418-423,432
+deploy/kind/adx_build_env.py
+  h_3f4a8b8e6e41e4 1-99
+AGENTS.md
+  h_3f4a8b8e6e41e4 56,94-99,140,195,263-265,269-279
+  h_3f4a8b8e6e41e4 266-268
+deploy/akernel/charts/core/values.yaml
+  h_3f4a8b8e6e41e4 142-144,560-562
+builder/node.Dockerfile
+  h_3f4a8b8e6e41e4 5,11-12,19,21,25,30,45-48,54,56,78,81,114,117,155,179,182,206,209,231,234,310,313,340,347,350,378,381,410
+builder/README.md
+  h_3f4a8b8e6e41e4 3-6,10-11,13-15
+  h_3f4a8b8e6e41e4 12,177-178
+deploy/akernel/charts/core/templates/node/configmap.yaml
+  h_3f4a8b8e6e41e4 91,93-98,100,102-103
+deploy/kind/smoke.py
+  h_3f4a8b8e6e41e4 1-98
+deploy/kind/cluster.yaml
+  h_3f4a8b8e6e41e4 1-14
+builder/runtime.Dockerfile
+  h_3f4a8b8e6e41e4 5,10-13,21,23,41,53,56,80,83
+deploy/README.md
+  h_3f4a8b8e6e41e4 886-889
+  h_3f4a8b8e6e41e4 497-500
+deploy/kind/values.yaml
+  h_3f4a8b8e6e41e4 1-34
+deploy/kind/test_smoke.py
+  h_3f4a8b8e6e41e4 1-99
+.github/workflows/ci.yml
+  h_3f4a8b8e6e41e4 213
+deploy/kind/test_chart.py
+  h_3f4a8b8e6e41e4 1-103
+deploy/kind/README.md
+  h_3f4a8b8e6e41e4 1-17,19-37,39-168
+  h_3f4a8b8e6e41e4 18,38
+Makefile
+  h_3f4a8b8e6e41e4 67-73,156-162
+deploy/kind/manage.py
+  h_3f4a8b8e6e41e4 1-189,193-197,199-421
+  h_3f4a8b8e6e41e4 190-192,198,422-548
+deploy/scripts/build-image.sh
+  h_3f4a8b8e6e41e4 17,72,77-78,80-81,132-138,242-246,273-280,404,439,490
+  h_3f4a8b8e6e41e4 79,336-345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f97a5accd5950a0a85d7e8c323035ef8aac93768",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
