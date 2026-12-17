@@ -1,0 +1,18 @@
+AGENTS.md
+  h_3f4a8b8e6e41e4 121-125
+builder/runtime.Dockerfile
+  h_3f4a8b8e6e41e4 98-99,215
+builder/scripts/test-build-image.py
+  h_3f4a8b8e6e41e4 45-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "73190a3fbd60ca3339464bdc5191230158b09147",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
