@@ -1,0 +1,22 @@
+AGENTS.md
+  h_3f4a8b8e6e41e4 121-126,127
+builder/scripts/test-build-image.py
+  h_3f4a8b8e6e41e4 4,45,46,47,48-50,51-84,85
+.github/workflows/ci.yml
+  h_3f4a8b8e6e41e4 117-122
+builder/runtime.Dockerfile
+  h_3f4a8b8e6e41e4 95-96,100,215
+builder/scripts/build-runtime-erofs.sh
+  h_3f4a8b8e6e41e4 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7165bbe69a0e8532d9c7fb1f0ae47fbb4471edd5",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
