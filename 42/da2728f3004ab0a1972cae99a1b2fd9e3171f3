@@ -1,0 +1,50 @@
+.github/workflows/ci.yml
+  h_3f4a8b8e6e41e4 213
+AGENTS.md
+  h_3f4a8b8e6e41e4 56,94-99,197,265-281
+Makefile
+  h_3f4a8b8e6e41e4 68-74,157-163
+README.md
+  h_3f4a8b8e6e41e4 80-86
+builder/README.md
+  h_3f4a8b8e6e41e4 3,193
+deploy/README.md
+  h_3f4a8b8e6e41e4 497-500,886-889
+deploy/akernel/charts/core/templates/adx/public-service.yaml
+  h_3f4a8b8e6e41e4 2,34-36,40-42
+deploy/akernel/charts/core/templates/node/configmap.yaml
+  h_3f4a8b8e6e41e4 91,93-98,100,102-103
+deploy/akernel/charts/core/values.yaml
+  h_3f4a8b8e6e41e4 142-144,560-562
+deploy/kind/README.md
+  h_3f4a8b8e6e41e4 1-170
+deploy/kind/adx_build_env.py
+  h_3f4a8b8e6e41e4 1-99
+deploy/kind/cluster.yaml
+  h_3f4a8b8e6e41e4 1-14
+deploy/kind/manage.py
+  h_3f4a8b8e6e41e4 1-560
+deploy/kind/smoke.py
+  h_3f4a8b8e6e41e4 1-98
+deploy/kind/test_adx_build_env.py
+  h_3f4a8b8e6e41e4 1-88
+deploy/kind/test_chart.py
+  h_3f4a8b8e6e41e4 1-103
+deploy/kind/test_manage.py
+  h_3f4a8b8e6e41e4 1-576
+deploy/kind/test_smoke.py
+  h_3f4a8b8e6e41e4 1-99
+deploy/kind/values.yaml
+  h_3f4a8b8e6e41e4 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "42da2728f3004ab0a1972cae99a1b2fd9e3171f3",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
