@@ -9,7 +9,7 @@ AGENTS.md
 builder/scripts/test-build-image.py
   h_3f4a8b8e6e41e4 181-182,188,400-434,764
 builder/README.md
-  h_3f4a8b8e6e41e4 5-19
+  h_3f4a8b8e6e41e4 5-19,5-13,19
 Makefile
   h_3f4a8b8e6e41e4 64,131,152
 ---
