@@ -1,0 +1,14 @@
+builder/README.md
+  h_3f4a8b8e6e41e4 14-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "62e11ee59b108e3ee4673dc999d321588838a711",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
