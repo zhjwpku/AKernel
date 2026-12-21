@@ -1,0 +1,58 @@
+builder/node.Dockerfile
+  h_3f4a8b8e6e41e4 45-48,45-46,48,54,56,78,81,114,117,154,179,182,206,209,231,234,310,313,347,350,378,381,410
+deploy/scripts/build-image.sh
+  h_3f4a8b8e6e41e4 17,72,77-81,80-81,131,132,236-241,236,238-241,268-275,389,424,475
+builder/runtime.Dockerfile
+  h_3f4a8b8e6e41e4 10-13,21,23,41,53,56,80,83
+AGENTS.md
+  h_3f4a8b8e6e41e4 56,94-99,140-142,162,197,199,265-281
+builder/scripts/test-build-image.py
+  h_3f4a8b8e6e41e4 181-182,188,400-434,400,402,406-416,422,428,431-434,764
+builder/README.md
+  h_3f4a8b8e6e41e4 3,4,5-13,5-13,14-28,29,29,31,193
+Makefile
+  h_3f4a8b8e6e41e4 64,68-74,138,157-163,166
+.github/workflows/ci.yml
+  h_3f4a8b8e6e41e4 213
+README.md
+  h_3f4a8b8e6e41e4 80-86
+deploy/README.md
+  h_3f4a8b8e6e41e4 497-500,886-889
+deploy/akernel/charts/core/templates/adx/public-service.yaml
+  h_3f4a8b8e6e41e4 2,34-36,40-42
+deploy/akernel/charts/core/templates/node/configmap.yaml
+  h_3f4a8b8e6e41e4 91,93-98,100,102-103
+deploy/akernel/charts/core/values.yaml
+  h_3f4a8b8e6e41e4 142-144,560-562
+deploy/kind/README.md
+  h_3f4a8b8e6e41e4 1-170
+deploy/kind/adx_build_env.py
+  h_3f4a8b8e6e41e4 1-99
+deploy/kind/cluster.yaml
+  h_3f4a8b8e6e41e4 1-14
+deploy/kind/manage.py
+  h_3f4a8b8e6e41e4 1-560
+deploy/kind/smoke.py
+  h_3f4a8b8e6e41e4 1-98
+deploy/kind/test_adx_build_env.py
+  h_3f4a8b8e6e41e4 1-88
+deploy/kind/test_chart.py
+  h_3f4a8b8e6e41e4 1-103
+deploy/kind/test_manage.py
+  h_3f4a8b8e6e41e4 1-576
+deploy/kind/test_smoke.py
+  h_3f4a8b8e6e41e4 1-99
+deploy/kind/values.yaml
+  h_3f4a8b8e6e41e4 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e1d20624cf3d961b9bbf00d8d6436aafa802a22c",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}

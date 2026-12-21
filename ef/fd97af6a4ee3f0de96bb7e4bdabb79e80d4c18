@@ -1,0 +1,18 @@
+deploy/kind/README.md
+  h_3f4a8b8e6e41e4 11-20,157-169
+deploy/kind/manage.py
+  h_3f4a8b8e6e41e4 312-341,345,347-352,464-467
+deploy/kind/test_manage.py
+  h_3f4a8b8e6e41e4 47,80-85,87,209-210,482-515,521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "effd97af6a4ee3f0de96bb7e4bdabb79e80d4c18",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+deploy/standalone/manage.py
+  s_157bc131c76efd::t_eb5c5392d98a1a 244-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "983d89e0df82f112d1376983e56919c11213f892",
+  "prompts": {},
+  "sessions": {
+    "s_157bc131c76efd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28711-4179-7e20-b31d-655a6befedf6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}

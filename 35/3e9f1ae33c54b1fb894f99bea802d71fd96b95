@@ -1,0 +1,28 @@
+sdk/python/README.md
+  h_3f4a8b8e6e41e4 1457-1458
+sdk/python/akernel_sdk/_backends/adx.py
+  h_3f4a8b8e6e41e4 124-125,328,479-481,683,687,729,1255,1259-1260,1275-1277,1313-1318,1321-1327,1335-1336,1531-1532,1786-1794,1797-1805,2192-2203,2206,2211,2235,2237-2239,2243,2252,2263,2270-2274,2277-2279,2329-2331,2347-2349,2426-2436
+sdk/python/akernel_sdk/sandbox.py
+  h_3f4a8b8e6e41e4 71,508-510,532,540
+sdk/python/tests/unit/test_adx_backend.py
+  h_3f4a8b8e6e41e4 31,36,190-241,1118-1140
+sdk/python/tests/unit/test_creation_rollback.py
+  h_3f4a8b8e6e41e4 20,104-147
+sdk/python/tests/unit/test_runtime_diagnostics.py
+  h_3f4a8b8e6e41e4 344-370,409-432,442
+sdk/python/tests/unit/test_sandbox.py
+  h_3f4a8b8e6e41e4 44
+sdk/python/tests/unit/test_snapshots.py
+  h_3f4a8b8e6e41e4 492,495-497
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "353e9f1ae33c54b1fb894f99bea802d71fd96b95",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
