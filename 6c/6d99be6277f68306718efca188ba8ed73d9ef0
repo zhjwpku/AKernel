@@ -1,0 +1,14 @@
+sdk/python/README.md
+  h_3f4a8b8e6e41e4 194-201,204-210,213-218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "6c6d99be6277f68306718efca188ba8ed73d9ef0",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
