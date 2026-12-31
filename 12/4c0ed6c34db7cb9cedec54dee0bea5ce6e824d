@@ -1,0 +1,16 @@
+sdk/python/akernel_sdk/_backends/ray.py
+  h_3f4a8b8e6e41e4 103-104
+sdk/python/tests/unit/test_ray_backend.py
+  h_3f4a8b8e6e41e4 15-18,352-358,360-386
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "124c0ed6c34db7cb9cedec54dee0bea5ce6e824d",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}

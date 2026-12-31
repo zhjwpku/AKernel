@@ -1,0 +1,208 @@
+deploy/tests/ray_sandboxd/Containerfile
+  s_7f5c0f18fbcaac::t_ff7ef3fe44a6da 26,34
+  s_7f5c0f18fbcaac::t_c0266035210615 1-25,27-31,33,35-56
+  s_7f5c0f18fbcaac::t_3cf61b5ca79b36 32
+integrations/ray-sandboxd/README.md
+  s_7f5c0f18fbcaac::t_c0266035210615 1-4,9-36,42,46-58,63,72-76,78-85,87-91,98,112-115,123-136,144-188
+  s_7f5c0f18fbcaac::t_b265f946533cbd 137-143
+  s_7f5c0f18fbcaac::t_02a08e5254658a 6-8,43-45,64-71,77,92-93
+  s_7f5c0f18fbcaac::t_ff7ef3fe44a6da 5,37-41,59-62,86,94-97,99-111,116-122
+deploy/tests/ray_sandboxd/node.sh
+  s_7f5c0f18fbcaac::t_c0266035210615 1-74,82-118
+  s_7f5c0f18fbcaac::t_5a266cbe4365a7 75-81
+integrations/ray-sandboxd/akernel_ray_backend/http.py
+  s_7f5c0f18fbcaac::t_cb75bb5aa7047c 1-37,41-63
+  s_7f5c0f18fbcaac::t_d4a164e0f59430 38-40
+integrations/ray-sandboxd/worker/build.py
+  s_7f5c0f18fbcaac::t_35a4ae35676fb3 31-34
+  s_7f5c0f18fbcaac::t_c0266035210615 1-14,38-45,48-50,52-57,60-63,65-72,77-106
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 15-30,35-37,46-47,51,58-59,64,73-76
+integrations/ray-sandboxd/akernel_ray_backend/guest.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-257
+integrations/ray-sandboxd/akernel_ray_backend/lifecycle.py
+  s_7f5c0f18fbcaac::t_383aecd5151653 37-39,80-88
+  s_7f5c0f18fbcaac::t_c0266035210615 1-36,40-79,89-116
+deploy/tests/ray_sandboxd/test_run.py
+  s_7f5c0f18fbcaac::t_afc8243063da0b 21,42-60,71
+  s_7f5c0f18fbcaac::t_5351b8e89b3892 6,10,18-20,22,26-41
+  s_7f5c0f18fbcaac::t_1deb712d536160 23-25
+  s_7f5c0f18fbcaac::t_08bdc5b11d762a 61-70
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 1-5,7-9,11-17,72-261
+integrations/ray-sandboxd/akernel_ray_backend/__init__.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-5
+integrations/ray-sandboxd/akernel_ray_backend/generated/__init__.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1
+integrations/ray-sandboxd/akernel_ray_backend/backend.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-75,77-110,113-153,158-308,314-400,403-427,429-465,468-584
+  s_7f5c0f18fbcaac::t_b265f946533cbd 76,154-157,401-402,428
+  s_7f5c0f18fbcaac::t_8067add5403514 111-112,309-313,466-467
+integrations/ray-sandboxd/akernel_ray_backend/reaper.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-113
+sdk/python/akernel_sdk/sandbox.py
+  s_7f5c0f18fbcaac::t_f51e12e41d6abd 36,438
+sdk/python/akernel_sdk/_addresses.py
+  s_7f5c0f18fbcaac::t_d69169c0f7993b 34,114-141
+  s_7f5c0f18fbcaac::t_309c58fe913317 142-143
+sdk/python/akernel_sdk/cli.py
+  s_7f5c0f18fbcaac::t_d69169c0f7993b 30,598-599
+  s_7f5c0f18fbcaac::t_a040b12d22b2a5 600
+sdk/python/akernel_sdk/_ephemeral_images.py
+  s_7f5c0f18fbcaac::t_f51e12e41d6abd 21,51,93
+integrations/ray-sandboxd/akernel_ray_backend/__main__.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-6
+integrations/ray-sandboxd/scripts/generate_protos.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-60
+integrations/ray-sandboxd/akernel_ray_backend/generated/sandbox_api_pb2.py
+  s_7f5c0f18fbcaac::t_1000cc1ba4a2f0 1-163
+integrations/ray-sandboxd/tests/test_backend.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-35,37-133,135-345,350-386,388-397,402-410,412-424,426-430,434-452,454-458,460-466,468-469,472-480,518-520,524,526-527,532,534-543,547-599,601-613,615-651,653-772
+  s_7f5c0f18fbcaac::t_b265f946533cbd 425,431-433,453,459,467,470-471,481-507,511-517
+  s_7f5c0f18fbcaac::t_c5751ed548b313 508-510
+  s_7f5c0f18fbcaac::t_5d5600b19284a6 773-804
+  s_7f5c0f18fbcaac::t_9d2468ae3b054a 528-530,544-546
+  s_7f5c0f18fbcaac::t_8067add5403514 36,134,346-349,387,398-401,411,600,614,652
+  s_7f5c0f18fbcaac::t_5a266cbe4365a7 521-523,525,531,533
+sdk/python/akernel_sdk/_backends/registry.py
+  s_7f5c0f18fbcaac::t_d69169c0f7993b 26-31,34-38,41-42,46,50,75-76,84-93,100-104,117-122,127,129-132,135
+integrations/ray-sandboxd/worker/start_result_test.go
+  s_7f5c0f18fbcaac::t_c0266035210615 1-3,5-10,12-17,23-30,64-67,72,78-79,87,122,169
+  s_7f5c0f18fbcaac::t_b265f946533cbd 59
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 4,18-22,31-58,60-63,68-71,73-77,80-86,123-168
+  s_7f5c0f18fbcaac::t_35a4ae35676fb3 11,88-121
+sdk/python/tests/unit/test_ray_backend.py
+  s_7f5c0f18fbcaac::t_4b632399ab9770 26-29,116-117,123-143
+  s_7f5c0f18fbcaac::t_d69169c0f7993b 1-3,5-25,30-41,44-72,78-96,151-173,175-177,181-202,204-209,211-221,223-237,239-245,247-265,267-276,278-288,290-305,309-316,318-320,324-325,331-335,378-384,386-395,399-408,412-423,425-432,434-439,441-462,464-475,477-489,491-516,531-537,542-544,559-560,583-599,601-613,615-693,695-715,717,719-721,723-732,734-758,760-765
+  s_7f5c0f18fbcaac::t_536d3e9a825210 343-345,517-530
+  s_7f5c0f18fbcaac::t_66ce88bb17812e 119-121
+  s_7f5c0f18fbcaac::t_b3a34546bf986a 339,349-354
+  s_7f5c0f18fbcaac::t_42b7ceae54bb08 4,42-43,73-77,97-109,113-115,144-150,174,178-180,203,210,222,238,246,266,277,289,385,424,433,440,463,476,490,600,614,694,722,733,759
+  s_7f5c0f18fbcaac::t_22425c3cb322e7 118,122
+  s_7f5c0f18fbcaac::t_718effaa5455e4 317,326-330,336-338,340-342,346-348,355-377,545-558,561-582,716,718
+  s_7f5c0f18fbcaac::t_a256cc57c1c11f 110-112,306-308,321-323,396-398,409-411,538-541
+sdk/python/akernel_sdk/_resource_api.py
+  s_7f5c0f18fbcaac::t_d69169c0f7993b 28,71
+integrations/ray-sandboxd/worker/start_result.go
+  s_7f5c0f18fbcaac::t_35a4ae35676fb3 13,25-39
+  s_7f5c0f18fbcaac::t_c0266035210615 1-3,5-8,10-12,14-19,54-56,63-65,68-69,91-92,101,103-104,107-108,112-117
+  s_7f5c0f18fbcaac::t_b265f946533cbd 110
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 4,9,20-24,40-53,57-62,66-67,70-90,93-100,102,105-106,109,111
+integrations/ray-sandboxd/akernel_ray_backend/image.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-47,50-66
+  s_7f5c0f18fbcaac::t_8067add5403514 48-49
+integrations/ray-sandboxd/akernel_ray_backend/async_utils.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-137
+deploy/tests/ray_sandboxd/driver.py
+  s_7f5c0f18fbcaac::t_8067add5403514 83
+  s_7f5c0f18fbcaac::t_c0266035210615 1-15,17-82,84-92,94,100-107
+  s_7f5c0f18fbcaac::t_368bfa8648edcf 16,93,95-97,99
+  s_7f5c0f18fbcaac::t_3cf61b5ca79b36 98
+integrations/ray-sandboxd/tests/test_http.py
+  s_7f5c0f18fbcaac::t_cb75bb5aa7047c 1-79
+deploy/tests/ray_sandboxd/run.py
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 10,28,360-430,498-535,542-543,548-552,554-563,565-583,586-587
+  s_7f5c0f18fbcaac::t_368bfa8648edcf 53,268-273,277-279,289
+  s_7f5c0f18fbcaac::t_08bdc5b11d762a 274-276,280-288
+  s_7f5c0f18fbcaac::t_c0266035210615 1-9,11-27,29-52,54-267,290-359,431-497,536-541,544-547,553,564,584-585,588-618
+sdk/python/akernel_sdk/_client.py
+  s_7f5c0f18fbcaac::t_d69169c0f7993b 18,20,51,53
+AGENTS.md
+  s_7f5c0f18fbcaac::t_c5f9b100e75e44 53-54
+  s_7f5c0f18fbcaac::t_c0266035210615 44-49
+  s_7f5c0f18fbcaac::t_02a08e5254658a 50-52,811-815
+sdk/python/README.md
+  s_7f5c0f18fbcaac::t_02a08e5254658a 14,172-219,224-227
+  s_7f5c0f18fbcaac::t_0b0234e07eeecc 220-223
+  s_7f5c0f18fbcaac::t_2e4a0b2ac5482f 228
+deploy/tests/ray_sandboxd/live.py
+  s_7f5c0f18fbcaac::t_5a266cbe4365a7 93-95,97,106,111-118,296-298
+  s_7f5c0f18fbcaac::t_b265f946533cbd 294-295
+  s_7f5c0f18fbcaac::t_368bfa8648edcf 8-9,15-16,195,316-319,459-481,486-494,498-502,506-513
+  s_7f5c0f18fbcaac::t_8067add5403514 157,186,276,337,426
+  s_7f5c0f18fbcaac::t_c0266035210615 1-7,10-14,17-38,40-41,48-92,96,98-105,107-110,119-156,158-185,187-194,196-275,277-293,299-311,330-332,334-336,338-339,341-356,358-364,366-390,392-393,398,439-441,450,522-533
+  s_7f5c0f18fbcaac::t_ff2b904049b14f 39,42-47,312-315,320-329,333,340,357,365,391,394-397,399-425,427-438,442-449,451-458,503-505,514-521
+  s_7f5c0f18fbcaac::t_08bdc5b11d762a 482-485,495-497
+integrations/ray-sandboxd/tests/test_image.py
+  s_7f5c0f18fbcaac::t_8067add5403514 19-23,30-37,50
+  s_7f5c0f18fbcaac::t_c0266035210615 1-18,24-29,38-49,51-55
+sdk/python/akernel_sdk/_backends/ray.py
+  s_7f5c0f18fbcaac::t_cd21847cf415c3 28,192,360-362,370,375,377-381,386-393,426,450-452,464-468,527,548
+  s_7f5c0f18fbcaac::t_d69169c0f7993b 1-14,16-23,25-27,29-46,48-52,55-99,101-102,104-117,122-147,150-175,177-191,194-202,227-328,341,343-359,363-365,371-373,382-385,394-411,413-424,427-449,453-455,459-463,469-479,485-500,505-526,528-547,549-550,553,555-638
+  s_7f5c0f18fbcaac::t_eefb90c142e431 100,103,212-215
+  s_7f5c0f18fbcaac::t_66ce88bb17812e 338-340
+  s_7f5c0f18fbcaac::t_a256cc57c1c11f 220-223,342
+  s_7f5c0f18fbcaac::t_d1603aeff33769 24,53-54,193,334-337,366-369,374,376,412,425,456-458,480-484,501-504,551-552,554
+  s_7f5c0f18fbcaac::t_f51e12e41d6abd 15,47,118-121,148-149,203-211,216-219,224-226,329
+  s_7f5c0f18fbcaac::t_d11e9cd1ffd0a6 176,330-333
+integrations/ray-sandboxd/akernel_ray_backend/generated/sandbox_api_pb2_grpc.py
+  s_7f5c0f18fbcaac::t_cee1f976341591 1-308
+.gitignore
+  s_7f5c0f18fbcaac::t_c0266035210615 17-18
+integrations/ray-sandboxd/pyproject.toml
+  s_7f5c0f18fbcaac::t_c0266035210615 1-22
+deploy/tests/ray_sandboxd/README.md
+  s_7f5c0f18fbcaac::t_9db53e09335111 17
+  s_7f5c0f18fbcaac::t_c0266035210615 1-4,13-15,19-23,25-28,31-37,39,41-54,61-72
+  s_7f5c0f18fbcaac::t_afc8243063da0b 5-6,8-10,30,38,40,56-60,73-74
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 75-82
+  s_7f5c0f18fbcaac::t_3cf61b5ca79b36 7,24,29
+  s_7f5c0f18fbcaac::t_ff7ef3fe44a6da 11-12,55
+  s_7f5c0f18fbcaac::t_5a266cbe4365a7 16,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3becb0bb6f8a66a948cc46b0be8f68ce0f3207fe",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_7f5c0f18fbcaac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-89cc-7173-ac10-31548f7109be",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_02a08e5254658a": 62,
+    "t_08bdc5b11d762a": 6,
+    "t_0b0234e07eeecc": 62,
+    "t_1deb712d536160": 56,
+    "t_22425c3cb322e7": 62,
+    "t_35a4ae35676fb3": 1,
+    "t_368bfa8648edcf": 6,
+    "t_383aecd5151653": 1,
+    "t_3cf61b5ca79b36": 56,
+    "t_42b7ceae54bb08": 62,
+    "t_436557d8439fa6": 6,
+    "t_4b632399ab9770": 62,
+    "t_5351b8e89b3892": 56,
+    "t_536d3e9a825210": 62,
+    "t_5a266cbe4365a7": 56,
+    "t_5d5600b19284a6": 1,
+    "t_66ce88bb17812e": 62,
+    "t_718effaa5455e4": 6,
+    "t_8067add5403514": 56,
+    "t_9d2468ae3b054a": 56,
+    "t_9db53e09335111": 56,
+    "t_a256cc57c1c11f": 62,
+    "t_afc8243063da0b": 6,
+    "t_b3a34546bf986a": 6,
+    "t_c5f9b100e75e44": 56,
+    "t_cb75bb5aa7047c": 62,
+    "t_cd21847cf415c3": 62,
+    "t_d11e9cd1ffd0a6": 62,
+    "t_d1603aeff33769": 6,
+    "t_d4a164e0f59430": 62,
+    "t_d69169c0f7993b": 62,
+    "t_eefb90c142e431": 62,
+    "t_f51e12e41d6abd": 62,
+    "t_ff2b904049b14f": 1,
+    "t_ff7ef3fe44a6da": 56
+  }
+}

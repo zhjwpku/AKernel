@@ -1,0 +1,35 @@
+deploy/tests/ray_sandboxd/node.sh
+  s_7f5c0f18fbcaac::t_c0266035210615 1-114
+deploy/tests/ray_sandboxd/README.md
+  s_7f5c0f18fbcaac::t_c0266035210615 1-59
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 60-67
+deploy/tests/ray_sandboxd/driver.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-103
+deploy/tests/ray_sandboxd/run.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-9,11-27,29-340,412-478,517-522,525-528,534,545,565-566,569-599
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 10,28,341-411,479-516,523-524,529-533,535-544,546-564,567-568
+deploy/tests/ray_sandboxd/Containerfile
+  s_7f5c0f18fbcaac::t_c0266035210615 1-56
+deploy/tests/ray_sandboxd/live.py
+  s_7f5c0f18fbcaac::t_c0266035210615 1-270,274-351,355-421
+  s_7f5c0f18fbcaac::t_b265f946533cbd 271-273
+  s_7f5c0f18fbcaac::t_6f448756324039 352-354
+deploy/tests/ray_sandboxd/test_run.py
+  s_7f5c0f18fbcaac::t_ac66431e9a8146 1-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f76d31a57d6266460ff094c2555f9746a6f268ab",
+  "prompts": {},
+  "sessions": {
+    "s_7f5c0f18fbcaac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-89cc-7173-ac10-31548f7109be",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}

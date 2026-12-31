@@ -1,0 +1,37 @@
+sdk/python/README.md
+  h_3f4a8b8e6e41e4 14,172-198,210-216
+  h_3f4a8b8e6e41e4 199-209
+sdk/python/akernel_sdk/sandbox.py
+  h_3f4a8b8e6e41e4 36,438
+sdk/python/akernel_sdk/_ephemeral_images.py
+  h_3f4a8b8e6e41e4 22,76,118
+AGENTS.md
+  h_3f4a8b8e6e41e4 785-787
+  h_3f4a8b8e6e41e4 788-789
+sdk/python/akernel_sdk/_backends/ray.py
+  h_3f4a8b8e6e41e4 1-18,20-24,26-44,47-103,105-130,135-141,155-156,158-197,200-208,214-221,223-225,230-236,238-241,249-251,254-283,291-375,377-382,384-401,403-429
+  h_3f4a8b8e6e41e4 19,25,45-46,104,131-134,142-154,157,198-199,209-213,222,226-229,237,242-248,252-253,284-290,376,383,402
+sdk/python/tests/unit/test_ray_backend.py
+  h_3f4a8b8e6e41e4 1-14,16,18-30,32-42,44-67,70-124,173-192,195-207,265-285
+  h_3f4a8b8e6e41e4 15,17,31,43,68-69,125-172,193-194,208-264
+sdk/python/akernel_sdk/_resource_api.py
+  h_3f4a8b8e6e41e4 28,71
+sdk/python/akernel_sdk/cli.py
+  h_3f4a8b8e6e41e4 30,598-600
+sdk/python/akernel_sdk/_backends/registry.py
+  h_3f4a8b8e6e41e4 30-34,37-38,42,46,71-72,96-100,128,130-133,136
+  h_3f4a8b8e6e41e4 23,27,80-89,113-123
+sdk/python/akernel_sdk/_client.py
+  h_3f4a8b8e6e41e4 19,21,72,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "5b15cf058e47508e84f922e9a5e4d5815ab7963d",
+  "prompts": {},
+  "humans": {
+    "h_3f4a8b8e6e41e4": {
+      "author": "Junwang Zhao <zhjwpku@gmail.com>"
+    }
+  }
+}
